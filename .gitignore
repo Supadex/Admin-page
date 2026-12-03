@@ -13,7 +13,6 @@ dist-ssr
 *.local
 
 ***REMOVED*** Editor directories and files
-
 .idea
 .DS_Store
 *.suo
@@ -28,6 +27,4 @@ AGENTS.md
 PROGRESS.md
 .agents/
 .cursorrules
-
-
-
+.env
