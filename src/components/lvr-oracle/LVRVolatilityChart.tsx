@@ -118,8 +118,8 @@ export const LVRVolatilityChart: React.FC<LVRVolatilityChartProps> = ({
         >
           <defs>
             <linearGradient id="draftAreaGradient" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="***REMOVED***34D399" stopOpacity="0.15" />
-              <stop offset="100%" stopColor="***REMOVED***34D399" stopOpacity="0.0" />
+              <stop offset="0%" stopColor="#34D399" stopOpacity="0.15" />
+              <stop offset="100%" stopColor="#34D399" stopOpacity="0.0" />
             </linearGradient>
           </defs>
 
@@ -156,7 +156,7 @@ export const LVRVolatilityChart: React.FC<LVRVolatilityChartProps> = ({
             y1={getY(baseFeeBps)}
             x2={width - padding.right}
             y2={getY(baseFeeBps)}
-            stroke="***REMOVED***94A3B8"
+            stroke="#94A3B8"
             strokeDasharray="4 4"
             strokeWidth="1.2"
             opacity="0.6"
@@ -171,13 +171,13 @@ export const LVRVolatilityChart: React.FC<LVRVolatilityChartProps> = ({
           </text>
 
           {/* Area under Draft */}
-          {hasDiffs && <path d={draftAreaPath} fill="url(***REMOVED***draftAreaGradient)" />}
+          {hasDiffs && <path d={draftAreaPath} fill="url(#draftAreaGradient)" />}
 
           {/* Current On-chain Path */}
           <path
             d={currentPath}
             fill="none"
-            stroke="***REMOVED***64748B"
+            stroke="#64748B"
             strokeWidth="2"
             strokeDasharray={hasDiffs ? '4 4' : undefined}
             opacity={hasDiffs ? 0.7 : 1}
@@ -188,7 +188,7 @@ export const LVRVolatilityChart: React.FC<LVRVolatilityChartProps> = ({
             <path
               d={draftPath}
               fill="none"
-              stroke="***REMOVED***34D399"
+              stroke="#34D399"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
@@ -202,7 +202,7 @@ export const LVRVolatilityChart: React.FC<LVRVolatilityChartProps> = ({
                 y1={padding.top}
                 x2={getX(hoverIndex)}
                 y2={padding.top + graphHeight}
-                stroke="***REMOVED***34D399"
+                stroke="#34D399"
                 strokeWidth="1"
                 strokeDasharray="2 2"
               />
@@ -211,14 +211,14 @@ export const LVRVolatilityChart: React.FC<LVRVolatilityChartProps> = ({
                 cx={getX(hoverIndex)}
                 cy={getY(hoveredPoint.currentFeeBps)}
                 r="4"
-                fill="***REMOVED***64748B"
+                fill="#64748B"
               />
               {hasDiffs && (
                 <circle
                   cx={getX(hoverIndex)}
                   cy={getY(hoveredPoint.draftFeeBps)}
                   r="4.5"
-                  fill="***REMOVED***34D399"
+                  fill="#34D399"
                 />
               )}
             </g>

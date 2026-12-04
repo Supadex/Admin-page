@@ -62,7 +62,7 @@ export const Tabs: React.FC<TabsProps> = ({
   return (
     <div
       className={cn(
-        'inline-flex items-center p-1 bg-[***REMOVED***181A20] dark:bg-[***REMOVED***181A20] light:bg-[***REMOVED***E4E4E7] border border-white/[0.06] rounded-xl',
+        'inline-flex items-center p-1 bg-[#181A20] dark:bg-[#181A20] light:bg-[#E4E4E7] border border-white/[0.06] rounded-xl',
         className
       )}
     >

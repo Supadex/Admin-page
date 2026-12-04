@@ -538,7 +538,7 @@ export const CreatePoolPage: React.FC<CreatePoolPageProps> = ({
         {/* LEFT COLUMN: 4 Step Deployment Configuration Form */}
         <div className="lg:col-span-7 space-y-6 relative z-0">
           {/* STEP 1: Select Token Pair */}
-          <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-xs space-y-4">
+          <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-xs space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2.5">
                 <span className="w-5 h-5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-black text-[11px] font-bold flex items-center justify-center font-mono">
@@ -634,7 +634,7 @@ export const CreatePoolPage: React.FC<CreatePoolPageProps> = ({
           </div>
 
           {/* STEP 2: AMM Curve Engine Architecture */}
-          <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-xs space-y-4">
+          <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-xs space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2.5">
                 <span className="w-5 h-5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-black text-[11px] font-bold flex items-center justify-center font-mono">
@@ -760,7 +760,7 @@ export const CreatePoolPage: React.FC<CreatePoolPageProps> = ({
           </div>
 
           {/* STEP 3: Base Fee & Hook Attachment */}
-          <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-xs space-y-4">
+          <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-xs space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2.5">
                 <span className="w-5 h-5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-black text-[11px] font-bold flex items-center justify-center font-mono">
@@ -959,7 +959,7 @@ export const CreatePoolPage: React.FC<CreatePoolPageProps> = ({
             </div>
           )}
           {/* Deterministic PoolId & Summary Card */}
-          <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-xs space-y-4 min-w-0 overflow-hidden">
+          <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-xs space-y-4 min-w-0 overflow-hidden">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Hash className="w-4 h-4 text-neutral-900 dark:text-white" />

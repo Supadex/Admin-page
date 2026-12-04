@@ -94,7 +94,7 @@ export const ConfirmModal: React.FC<ConfirmModalProps> = ({
               value={typedValue}
               onChange={(e) => setTypedValue(e.target.value)}
               placeholder={confirmationKeyword}
-              className="w-full bg-neutral-100 dark:bg-[***REMOVED***08090B] border border-neutral-200 dark:border-white/[0.12] rounded-xl px-3.5 py-2 text-xs font-mono text-neutral-900 dark:text-white placeholder:text-neutral-400 dark:placeholder:text-neutral-600 focus:outline-none focus:border-red-500/50 transition-colors"
+              className="w-full bg-neutral-100 dark:bg-[#08090B] border border-neutral-200 dark:border-white/[0.12] rounded-xl px-3.5 py-2 text-xs font-mono text-neutral-900 dark:text-white placeholder:text-neutral-400 dark:placeholder:text-neutral-600 focus:outline-none focus:border-red-500/50 transition-colors"
             />
           </div>
         )}

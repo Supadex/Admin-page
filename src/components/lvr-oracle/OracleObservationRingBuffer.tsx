@@ -80,7 +80,7 @@ export const OracleObservationRingBuffer: React.FC<OracleObservationRingBufferPr
                       : 'bg-subtle-theme border-hairline-theme text-secondary-theme hover:text-primary-theme'
                   }`}
                 >
-                  <div className="text-[10px] uppercase tracking-wider">Slot ***REMOVED***{obs.index}</div>
+                  <div className="text-[10px] uppercase tracking-wider">Slot #{obs.index}</div>
                   <div className="text-xs font-bold my-0.5 truncate text-primary-theme">
                     {obs.timeAgoFormatted}
                   </div>
