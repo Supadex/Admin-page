@@ -24,7 +24,7 @@ createAppKit({
   metadata,
   themeMode: 'dark',
   themeVariables: {
-    '--w3m-accent': '***REMOVED***10B981',
+    '--w3m-accent': '#10B981',
     '--w3m-border-radius-master': '12px',
     '--w3m-font-family': 'Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
   },

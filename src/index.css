@@ -7,22 +7,22 @@
   html.dark,
   [data-theme="dark"],
   body.dark {
-    --bg-base: ***REMOVED***08090b;
-    --bg-surface: ***REMOVED***111317;
-    --bg-elevated: ***REMOVED***181a20;
+    --bg-base: #08090b;
+    --bg-surface: #111317;
+    --bg-elevated: #181a20;
     --bg-subtle: rgba(255, 255, 255, 0.04);
     --border-hairline: rgba(255, 255, 255, 0.08);
     --border-active: rgba(255, 255, 255, 0.22);
-    --text-primary: ***REMOVED***f3f4f6;
-    --text-secondary: ***REMOVED***9ca3af;
-    --text-tertiary: ***REMOVED***6b7280;
-    --accent-primary: ***REMOVED***ffffff;
-    --accent-primary-text: ***REMOVED***000000;
-    --accent-secondary: ***REMOVED***27272a;
+    --text-primary: #f3f4f6;
+    --text-secondary: #9ca3af;
+    --text-tertiary: #6b7280;
+    --accent-primary: #ffffff;
+    --accent-primary-text: #000000;
+    --accent-secondary: #27272a;
     --accent-subtle: rgba(255, 255, 255, 0.08);
-    --color-success: ***REMOVED***34d399;
-    --color-warning: ***REMOVED***fbbf24;
-    --color-danger: ***REMOVED***f87171;
+    --color-success: #34d399;
+    --color-warning: #fbbf24;
+    --color-danger: #f87171;
     --radius-xs: 4px;
     --radius-sm: 8px;
     --radius-md: 12px;
@@ -36,22 +36,22 @@
   html.light,
   [data-theme="light"],
   body.light {
-    --bg-base: ***REMOVED***f8f9fa;
-    --bg-surface: ***REMOVED***ffffff;
-    --bg-elevated: ***REMOVED***f1f3f5;
+    --bg-base: #f8f9fa;
+    --bg-surface: #ffffff;
+    --bg-elevated: #f1f3f5;
     --bg-subtle: rgba(0, 0, 0, 0.03);
     --border-hairline: rgba(0, 0, 0, 0.09);
     --border-active: rgba(0, 0, 0, 0.25);
-    --text-primary: ***REMOVED***111827;
-    --text-secondary: ***REMOVED***4b5563;
-    --text-tertiary: ***REMOVED***9ca3af;
-    --accent-primary: ***REMOVED***000000;
-    --accent-primary-text: ***REMOVED***ffffff;
-    --accent-secondary: ***REMOVED***e4e4e7;
+    --text-primary: #111827;
+    --text-secondary: #4b5563;
+    --text-tertiary: #9ca3af;
+    --accent-primary: #000000;
+    --accent-primary-text: #ffffff;
+    --accent-secondary: #e4e4e7;
     --accent-subtle: rgba(0, 0, 0, 0.06);
-    --color-success: ***REMOVED***059669;
-    --color-warning: ***REMOVED***d97706;
-    --color-danger: ***REMOVED***dc2626;
+    --color-success: #059669;
+    --color-warning: #d97706;
+    --color-danger: #dc2626;
   }
 
   body {

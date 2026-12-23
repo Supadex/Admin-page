@@ -100,7 +100,7 @@ export const RoleRosterTable: React.FC<RoleRosterTableProps> = ({
                       </Badge>
                     </td>
                     <td className="px-4 py-3 text-right font-mono text-secondary-theme">
-                      {entry.lastUpdatedBlock != null ? `***REMOVED***${entry.lastUpdatedBlock}` : '—'}
+                      {entry.lastUpdatedBlock != null ? `#${entry.lastUpdatedBlock}` : '—'}
                     </td>
                   </tr>
                 ))}
